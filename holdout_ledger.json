@@ -1,0 +1,92 @@
+[
+ {
+  "ts": "2026-12-05T19:02:42+0000",
+  "research_version": "v9.8.1-rerun (P0-2/P0-3/P0-5 fixed)",
+  "holdout_range": "2025-01-01..2026-11-13",
+  "dataset_sha256": "31d60dc7fe58e012ae29bc25be78ec8da77632d150f92ec94a3af77d5656e7a8",
+  "config_sha256": "123c1ccc404c957079c3468620a1a79c5510a01042adaea7ef44d108f13ceabd",
+  "effective_trials": {
+   "stage1_grid": 90,
+   "stage2_grid": 108,
+   "stage3_gate": 10,
+   "wfa_selections": 35,
+   "total": 243,
+   "note": "شمارش از فایل‌های پژوهش — قابل‌بازتولید"
+  },
+  "carry_positions": false,
+  "results": {
+   "NEW_v981_mo2": {
+    "trades": 333,
+    "cagr_pct": 12.69,
+    "mdd_pct": 23.85,
+    "mtm_mdd_pct": 23.85,
+    "pf": 1.07,
+    "sharpe_ann": 0.648,
+    "win_rate": 35.1,
+    "avg_r": 0.1331,
+    "max_exposure_notional": 8284.0,
+    "dsr": 0.0548,
+    "dsr_t_stat": 1.435
+   },
+   "NEW_v981_mo3": {
+    "trades": 333,
+    "cagr_pct": 9.97,
+    "mdd_pct": 26.05,
+    "mtm_mdd_pct": 26.05,
+    "pf": 1.07,
+    "sharpe_ann": 0.532,
+    "win_rate": 35.1,
+    "avg_r": 0.1331,
+    "max_exposure_notional": 7915.0,
+    "dsr": 0.0548,
+    "dsr_t_stat": 1.435
+   }
+  },
+  "seq": 1
+ },
+ {
+  "ts": "2026-12-05T19:03:03+0000",
+  "research_version": "v9.8.1-rerun (P0-2/P0-3/P0-5 fixed)",
+  "holdout_range": "2025-01-01..2026-11-13",
+  "dataset_sha256": "31d60dc7fe58e012ae29bc25be78ec8da77632d150f92ec94a3af77d5656e7a8",
+  "config_sha256": "123c1ccc404c957079c3468620a1a79c5510a01042adaea7ef44d108f13ceabd",
+  "effective_trials": {
+   "stage1_grid": 90,
+   "stage2_grid": 108,
+   "stage3_gate": 10,
+   "wfa_selections": 35,
+   "total": 243,
+   "note": "شمارش از فایل‌های پژوهش — قابل‌بازتولید"
+  },
+  "carry_positions": false,
+  "results": {
+   "NEW_v981_mo2": {
+    "trades": 155,
+    "cagr_pct": 12.69,
+    "mdd_pct": 23.85,
+    "mtm_mdd_pct": 23.85,
+    "pf": 1.139,
+    "sharpe_ann": 0.648,
+    "win_rate": 34.2,
+    "avg_r": 0.1922,
+    "max_exposure_notional": 8284.0,
+    "dsr": 0.0266,
+    "dsr_t_stat": 1.239
+   },
+   "NEW_v981_mo3": {
+    "trades": 162,
+    "cagr_pct": 9.97,
+    "mdd_pct": 26.05,
+    "mtm_mdd_pct": 26.05,
+    "pf": 1.089,
+    "sharpe_ann": 0.532,
+    "win_rate": 33.3,
+    "avg_r": 0.164,
+    "max_exposure_notional": 7915.0,
+    "dsr": 0.02,
+    "dsr_t_stat": 1.102
+   }
+  },
+  "seq": 2
+ }
+]

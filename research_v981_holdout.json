@@ -1,0 +1,28 @@
+{
+ "NEW_v981_mo2": {
+  "trades": 155,
+  "cagr_pct": 12.69,
+  "mdd_pct": 23.85,
+  "mtm_mdd_pct": 23.85,
+  "pf": 1.139,
+  "sharpe_ann": 0.648,
+  "win_rate": 34.2,
+  "avg_r": 0.1922,
+  "max_exposure_notional": 8284.0,
+  "dsr": 0.0266,
+  "dsr_t_stat": 1.239
+ },
+ "NEW_v981_mo3": {
+  "trades": 162,
+  "cagr_pct": 9.97,
+  "mdd_pct": 26.05,
+  "mtm_mdd_pct": 26.05,
+  "pf": 1.089,
+  "sharpe_ann": 0.532,
+  "win_rate": 33.3,
+  "avg_r": 0.164,
+  "max_exposure_notional": 7915.0,
+  "dsr": 0.02,
+  "dsr_t_stat": 1.102
+ }
+}

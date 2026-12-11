@@ -1,0 +1,66 @@
+{
+ "manifest_version": 2,
+ "generated": "2026-11-26T19:01:38",
+ "version": "9.5.1-execution-integrity",
+ "name": "APEX v9.5.1 Execution Integrity & Recovery Hardening",
+ "base": "9.5.0-phase24 + audit fixes",
+ "commit": "f12d8e3+",
+ "tests": {
+  "runner": "run_regression.py (تعداد از خود runner — نه دستی)",
+  "total_ok_range": "908–945 بین اجراها (چک‌های شرطیِ digest تصادفی paper_fill)",
+  "total_fail": 0,
+  "suites": 38,
+  "all_pass": true,
+  "report_file": "test_report.json (آخرین اجرا: 945/0)",
+  "fault_injection": "test_v951_fault_injection.py — 29/0",
+  "pytest_collect": "clean (no INTERNALERROR)",
+  "stability": "۵ اجرای پشت‌سرهم روی unpack تازه: fail=0 در همه"
+ },
+ "audit_fixes": {
+  "source": "ممیزی سخت‌گیرانهٔ بیرونی v9.5 — ۱۱/۱۱ یافته مستقل تأیید شد",
+  "P0-1": "per-order mode/leverage/op/origin تا لایهٔ API (FI-1)",
+  "P0-2": "PENDING_SEND recovery + esm dual-journal + rebuild merge + SQLite quarantine (FI-4/5/6/8)",
+  "P0-3": "user_intents رزرو قبل از ارسال RESERVED→SENDING→SENT/UNKNOWN→COMPLETED (FI-3)",
+  "P1-1": "paper دستی از سرویس واحد — idempotency برقرار (FI-2)",
+  "P1-2": "probe: fill-diff/position-closed/unknown → ok=False (FI-7)",
+  "P1-3": "op بدون بازتفسیر از sig؛ فروش اسپات=CLOSE (FI-10)",
+  "P1-4": "بله intent تا نتیجهٔ قطعی + unknown-msg؛ GUI wiring تأیید شد",
+  "P2": "origin=manual؛ price/amount در پاسخ live (FI-10)"
+ },
+ "verified_capabilities": [
+  "per-order mode routing: manual margin→margin API, spot→spot API (FI-1)",
+  "intent_id as durable DB key with pre-send reservation (user_intents UNIQUE)",
+  "crash between reservation and send → re-send returns intent-state-unknown, no second order (FI-3)",
+  "PENDING_SEND intent recovery: lock or seed in open (FI-4)",
+  "rebuild_state merges snapshot + newer unfinalized intents (FI-5)",
+  "esm_transition dual-journal: JSONL + SQLite Events (FI-6)",
+  "reconcile_probe: fill mismatch/position closed/unknown → ok=False (FI-7)",
+  "corrupt SQLite → quarantine + fresh ledger, no startup crash (FI-8)",
+  "corrupt/lost JSON → rebuild from snapshot/intents (FI-8)",
+  "live OPEN without price stamp → stale_price_unknown; CLOSE free (FI-9)",
+  "paper manual goes through unified service: risk+intent+ESM (FI-2)",
+  "manual intents recorded with origin=manual; spot sell op=CLOSE (FI-10)",
+  "pytest --collect-only clean; all standard suites in runner (38)"
+ ],
+ "unverified_capabilities": [
+  "real live-exchange probe run (mocks only; needs real API keys)",
+  "GUI visual/resize/network-cut on Windows (wiring verified in code; files now included in package)"
+ ],
+ "known_limitations": [
+  "intent result replay TTL=120s; after TTL a COMPLETED-but-stale intent won't answer unknown (redesign next phase)",
+  "GitHub Actions cache is not durable state storage; use persistent state_dir",
+  "manual price without price_ts_ms rejected for OPEN in live by design (stale_price_unknown)"
+ ],
+ "package_contents_additions": [
+  "apex_terminal_v7.py (GUI) — در بستهٔ بازبینی",
+  "Run_Windows.bat / Build_APEXv9_EXE.bat / Build_APEXv8_EXE.bat",
+  "data/PAXGUSDT_4h.csv, data/PAXGUSDT_1d.csv, data/USD_TMN_1d.csv, data/GOLD18_TMN_1d.csv — دادهٔ مورد نیاز test_advisor_card (شکست ۳تایی قبلی ZIP)",
+  "test_v951_fault_injection.py",
+  "CHANGELOG_v9_5_1.md"
+ ],
+ "audit_refs": [
+  "CHANGELOG_v9_5_1.md",
+  "HANDOFF_FOR_REVIEW.md",
+  "test_v951_fault_injection.py"
+ ]
+}

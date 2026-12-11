@@ -1,0 +1,48 @@
+{
+ "generated": "2026-11-14 20:05:48 UTC",
+ "env": "sandbox IP ابری — فینگرپرینت برای ردیابی drift بین اجراها",
+ "sources": [
+  {
+   "file": "/home/z/my-project/data/context_v6/BINANCE_BTC_1d.csv",
+   "rows": 3377,
+   "sha256": "1f2bbc4053b2392c3b7c8cb06f246c2bda2b5b6f2d1d7e8c9e087b7cfc39a408",
+   "note": "Binance Spot klines BTCUSDT 1d — حجم/حجم دلاری/تعداد معاملات/taker buy base؛ از ۲۰۱۷-۰۸-۱۷؛ HTTP 200"
+  },
+  {
+   "file": "/home/z/my-project/data/context_v6/FNG_1d.csv",
+   "rows": 3205,
+   "sha256": "7a1d77a595fa8bb83ea6b67f00cfe6892cf898043ba69c3a1ccc7f3fc5d8083d",
+   "note": "Alternative.me Fear&Greed؛ از ۲۰۱۸-۰۲-۰۱؛ HTTP 200"
+  },
+  {
+   "file": "/home/z/my-project/data/context_v6/ONCHAIN_1d.csv",
+   "rows": 5612,
+   "sha256": "ad6f36266719f585ba3a16fa825c807e4d17c07c186098fc7d1e49ad75b7390e",
+   "note": "blockchain.info charts (آدرس فعال یکتا/تعداد تراکنش/هش‌ریت)؛ از ۲۰۱۱-۰۷-۰۱؛ HTTP 200"
+  },
+  {
+   "file": "/home/z/my-project/data/FUNDING_8h.csv",
+   "rows": 7853,
+   "sha256": "ab187c32148d98843535b1f86643ff36076d6cfca84956d080e35c4cd2b74c6f",
+   "note": "موجود از نشست قبل (Binance Futures؛ از ۲۰۱۹-۰۹-۱۰ تا ۲۰۲۶-۱۱-۱۰) — فقط خواندنی؛ fapi برای این IP بن ۴۱۸ است و تازه‌سازی اینجا ممکن نبود"
+  },
+  {
+   "file": "/home/z/my-project/data/ETF_FLOWS_1d.csv",
+   "rows": 726,
+   "sha256": "54bcd6ca996ed67782ed01fd5d53367ab56ebdb64607dfbc11abb9f1a5bde922",
+   "note": "موجود از نشست قبل (فارس‌ساید؛ از ۲۰۲۴-۰۱-۱۱) — فقط خواندنی"
+  },
+  {
+   "file": "/home/z/my-project/data/context_v6/NEWS_GDELT_1d.csv",
+   "rows": 1388,
+   "sha256": "d83dfc7613db023f3d3d51ce73e7f62ec076ddf74654af682d911e1045d6cc07",
+   "note": "GDELT timelinetone «bitcoin» — پوشش ۲۰۲۱→۲۰۲۶ (۱۳۸۸ روز)؛ قطعه‌های ۲۰۱۷–۲۰۲۰ به‌دلیل HTTP 429 پایدار (IP ابری) گرفته نشدند؛ گیت خبری فقط روی پنجرهٔ train خودش (۲۰۲۱→۲۰۲۵) آزمون می‌شود"
+  },
+  {
+   "file": null,
+   "rows": 0,
+   "sha256": null,
+   "note": "fapi.binance.com (Open Interest/Long-Short): HTTP 418 — بن IP؛ تاریخچهٔ رایگان نهنگ وجود ندارد (Whale Alert پولی) — ثبت در پرامپت §۲"
+  }
+ ]
+}

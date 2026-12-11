@@ -1,0 +1,64 @@
+name: APEX v9 — معامله خودکار ۲۴/۷
+
+# هر ۱۰ دقیقه یک چرخهٔ کامل (حداکثر ضرب‌در ۶ در ساعت؛ رایگان و مجاز GitHub)
+on:
+  schedule:
+    - cron: "*/10 * * * *"
+  workflow_dispatch: {}   # اجرای دستی از دکمهٔ Run workflow
+
+concurrency:
+  group: apex-cycle
+  cancel-in-progress: false   # چرخه‌های هم‌زمان ممنوع (ضد سفارش تکراری)
+
+permissions:
+  contents: read
+
+jobs:
+  trade:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install deps
+        run: pip install cryptography
+
+      - name: One trade cycle (sync → signals → orders → manage → report)
+        env:
+          APEX_PUBLIC_KEY: ${{ secrets.APEX_PUBLIC_KEY }}
+          APEX_PRIVATE_KEY: ${{ secrets.APEX_PRIVATE_KEY }}
+          APEX_TOKEN: ${{ secrets.APEX_TOKEN }}
+          APEX_BALE_TOKEN: ${{ secrets.APEX_BALE_TOKEN }}
+          APEX_BALE_CHAT_ID: ${{ secrets.APEX_BALE_CHAT_ID }}
+          APEX_TG_BOT_TOKEN: ${{ secrets.APEX_TG_BOT_TOKEN }}
+          APEX_TG_CHAT_ID: ${{ secrets.APEX_TG_CHAT_ID }}
+          APEX_AUTO: ${{ vars.APEX_AUTO || 'on' }}
+          APEX_DRY: ${{ vars.APEX_DRY || 'on' }}
+          APEX_STATE_DIR: ${{ github.workspace }}/apex-state
+        run: python apex_v9/apex_runner.py --once
+
+      # state سبک (engine_state + ویزارد) را در cache نگه می‌داریم تا
+      # baseline ضرر/پوزیشن باز بین چرخه‌ها حفظ شود (بدون commit کردن راز‌ها)
+      - name: Save trade state cache
+        uses: actions/cache/save@v4
+        if: always()
+        with:
+          path: apex-state
+          key: apex-state-${{ github.run_id }}
+          enableCrossOsArchive: true
+
+  # بازگرداندن cache تازه برای چرخهٔ بعد (race-safe)
+  restore-cache:
+    runs-on: ubuntu-latest
+    needs: trade
+    if: always()
+    steps:
+      - uses: actions/cache/restore@v4
+        with:
+          path: apex-state
+          key: apex-state-${{ github.run_id }}
+          enableCrossOsArchive: true

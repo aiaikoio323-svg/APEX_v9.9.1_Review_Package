@@ -1,0 +1,6 @@
+{
+ "test_v99_phase6_paper.py": "نتیجهٔ PHASE 6: 13 چک موفق / 9 ناموفق",
+ "test_v94_phase1_regression.py": "exit=1   ✔ خودکار بلوکه",
+ "test_v951_fault_injection.py": "نتیجهٔ Fault-Injection v9.5.1: 27 چک موفق / 1 ناموفق",
+ "test_v981_audit2_remediation.py": "نتیجهٔ v9.8.1: 43 موفق / 0 ناموفق"
+}

@@ -1,0 +1,22 @@
+# v9.9.2 — خروجی‌های موقت پژوهش/تست و کش در git نمی‌آیند:
+__pycache__/
+*.pyc
+long_gate_out/
+short_gate_out/
+regime_corr_out/
+watchdog_out/
+test_bale_state/
+test_reporter_state/
+*.sqlite
+*.sqlite-journal
+*.sqlite-wal
+*.sqlite-shm
+# وضعیت موتور/دایرکتوری‌های runtime (دادهٔ محلی کاربر، نه سورس):
+engine_state.json
+signal_registry.json
+signal_state.json
+signal_journal.jsonl
+daily/
+*.log
+# پروژهٔ Next.js بالاترین سطح (خارج از baseline) قابل انتقال نیست:
+node_modules/

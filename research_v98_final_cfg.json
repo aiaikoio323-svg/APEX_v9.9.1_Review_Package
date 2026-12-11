@@ -1,0 +1,452 @@
+{
+ "params": {
+  "BTCUSDT": {
+   "entry_n": 36,
+   "exit_n": 18,
+   "s_entry_n": 12,
+   "s_exit_n": 12,
+   "stop_mult": 3.0,
+   "trail_mult": 4.0
+  },
+  "ETHUSDT": {
+   "entry_n": 36,
+   "exit_n": 12,
+   "s_entry_n": 12,
+   "s_exit_n": 12,
+   "stop_mult": 3.0,
+   "trail_mult": 4.0
+  },
+  "SOLUSDT": {
+   "entry_n": 36,
+   "exit_n": 18,
+   "s_entry_n": 12,
+   "s_exit_n": 12,
+   "stop_mult": 3.0,
+   "trail_mult": 4.0
+  },
+  "BNBUSDT": {
+   "entry_n": 24,
+   "exit_n": 12,
+   "s_entry_n": 12,
+   "s_exit_n": 12,
+   "stop_mult": 3.0,
+   "trail_mult": 4.0
+  },
+  "ADAUSDT": {
+   "entry_n": 48,
+   "exit_n": 12,
+   "s_entry_n": 12,
+   "s_exit_n": 12,
+   "stop_mult": 3.0,
+   "trail_mult": 3.0
+  },
+  "DOGEUSDT": {
+   "entry_n": 24,
+   "exit_n": 12,
+   "s_entry_n": 12,
+   "s_exit_n": 12,
+   "stop_mult": 5.0,
+   "trail_mult": 3.0
+  },
+  "ZECUSDT": {
+   "entry_n": 24,
+   "exit_n": 12,
+   "s_entry_n": 12,
+   "s_exit_n": 12,
+   "stop_mult": 3.0,
+   "trail_mult": 4.0
+  }
+ },
+ "provenance": {
+  "BTCUSDT": {
+   "entry_n": {
+    "counts": {
+     "48": 1,
+     "36": 2,
+     "24": 2
+    },
+    "tie_break": "tie→live_v97(36)",
+    "chosen": 36
+   },
+   "exit_n": {
+    "counts": {
+     "12": 2,
+     "18": 2,
+     "24": 1
+    },
+    "tie_break": "tie→live_v97(18)",
+    "chosen": 18
+   },
+   "s_entry_n": {
+    "counts": {
+     "12": 5
+    },
+    "tie_break": "clear_modal",
+    "chosen": 12
+   },
+   "s_exit_n": {
+    "counts": {
+     "12": 5
+    },
+    "tie_break": "clear_modal",
+    "chosen": 12
+   },
+   "stop_mult": {
+    "counts": {
+     "3.0": 4,
+     "4.0": 1
+    },
+    "tie_break": "clear_modal",
+    "chosen": 3.0
+   },
+   "trail_mult": {
+    "counts": {
+     "4.0": 4,
+     "3.0": 1
+    },
+    "tie_break": "clear_modal",
+    "chosen": 4.0
+   },
+   "_allow_short": {
+    "n_windows_noshort": 0,
+    "n_windows": 5,
+    "rule": "majority(>50%) → allow_short=False",
+    "result": true
+   }
+  },
+  "ETHUSDT": {
+   "entry_n": {
+    "counts": {
+     "36": 4,
+     "48": 1
+    },
+    "tie_break": "clear_modal",
+    "chosen": 36
+   },
+   "exit_n": {
+    "counts": {
+     "12": 4,
+     "24": 1
+    },
+    "tie_break": "clear_modal",
+    "chosen": 12
+   },
+   "s_entry_n": {
+    "counts": {
+     "12": 5
+    },
+    "tie_break": "clear_modal",
+    "chosen": 12
+   },
+   "s_exit_n": {
+    "counts": {
+     "12": 5
+    },
+    "tie_break": "clear_modal",
+    "chosen": 12
+   },
+   "stop_mult": {
+    "counts": {
+     "3.0": 4,
+     "4.0": 1
+    },
+    "tie_break": "clear_modal",
+    "chosen": 3.0
+   },
+   "trail_mult": {
+    "counts": {
+     "4.0": 4,
+     "3.0": 1
+    },
+    "tie_break": "clear_modal",
+    "chosen": 4.0
+   },
+   "_allow_short": {
+    "n_windows_noshort": 0,
+    "n_windows": 5,
+    "rule": "majority(>50%) → allow_short=False",
+    "result": true
+   }
+  },
+  "SOLUSDT": {
+   "entry_n": {
+    "counts": {
+     "36": 4,
+     "24": 1
+    },
+    "tie_break": "clear_modal",
+    "chosen": 36
+   },
+   "exit_n": {
+    "counts": {
+     "24": 1,
+     "18": 4
+    },
+    "tie_break": "clear_modal",
+    "chosen": 18
+   },
+   "s_entry_n": {
+    "counts": {
+     "12": 5
+    },
+    "tie_break": "clear_modal",
+    "chosen": 12
+   },
+   "s_exit_n": {
+    "counts": {
+     "12": 5
+    },
+    "tie_break": "clear_modal",
+    "chosen": 12
+   },
+   "stop_mult": {
+    "counts": {
+     "3.0": 5
+    },
+    "tie_break": "clear_modal",
+    "chosen": 3.0
+   },
+   "trail_mult": {
+    "counts": {
+     "4.0": 4,
+     "3.0": 1
+    },
+    "tie_break": "clear_modal",
+    "chosen": 4.0
+   },
+   "_allow_short": {
+    "n_windows_noshort": 0,
+    "n_windows": 5,
+    "rule": "majority(>50%) → allow_short=False",
+    "result": true
+   }
+  },
+  "BNBUSDT": {
+   "entry_n": {
+    "counts": {
+     "24": 2,
+     "36": 2,
+     "48": 1
+    },
+    "tie_break": "tie→live_v97(24)",
+    "chosen": 24
+   },
+   "exit_n": {
+    "counts": {
+     "12": 3,
+     "24": 1,
+     "18": 1
+    },
+    "tie_break": "clear_modal",
+    "chosen": 12
+   },
+   "s_entry_n": {
+    "counts": {
+     "12": 5
+    },
+    "tie_break": "clear_modal",
+    "chosen": 12
+   },
+   "s_exit_n": {
+    "counts": {
+     "12": 5
+    },
+    "tie_break": "clear_modal",
+    "chosen": 12
+   },
+   "stop_mult": {
+    "counts": {
+     "3.0": 3,
+     "5.0": 2
+    },
+    "tie_break": "clear_modal",
+    "chosen": 3.0
+   },
+   "trail_mult": {
+    "counts": {
+     "3.0": 1,
+     "4.0": 4
+    },
+    "tie_break": "clear_modal",
+    "chosen": 4.0
+   },
+   "_allow_short": {
+    "n_windows_noshort": 0,
+    "n_windows": 5,
+    "rule": "majority(>50%) → allow_short=False",
+    "result": true
+   }
+  },
+  "ADAUSDT": {
+   "entry_n": {
+    "counts": {
+     "24": 2,
+     "48": 3
+    },
+    "tie_break": "clear_modal",
+    "chosen": 48
+   },
+   "exit_n": {
+    "counts": {
+     "12": 4,
+     "18": 1
+    },
+    "tie_break": "clear_modal",
+    "chosen": 12
+   },
+   "s_entry_n": {
+    "counts": {
+     "12": 5
+    },
+    "tie_break": "clear_modal",
+    "chosen": 12
+   },
+   "s_exit_n": {
+    "counts": {
+     "12": 5
+    },
+    "tie_break": "clear_modal",
+    "chosen": 12
+   },
+   "stop_mult": {
+    "counts": {
+     "3.0": 4,
+     "4.0": 1
+    },
+    "tie_break": "clear_modal",
+    "chosen": 3.0
+   },
+   "trail_mult": {
+    "counts": {
+     "3.0": 4,
+     "4.0": 1
+    },
+    "tie_break": "clear_modal",
+    "chosen": 3.0
+   },
+   "_allow_short": {
+    "n_windows_noshort": 0,
+    "n_windows": 5,
+    "rule": "majority(>50%) → allow_short=False",
+    "result": true
+   }
+  },
+  "DOGEUSDT": {
+   "entry_n": {
+    "counts": {
+     "24": 3,
+     "36": 2
+    },
+    "tie_break": "clear_modal",
+    "chosen": 24
+   },
+   "exit_n": {
+    "counts": {
+     "18": 1,
+     "12": 4
+    },
+    "tie_break": "clear_modal",
+    "chosen": 12
+   },
+   "s_entry_n": {
+    "counts": {
+     "12": 5
+    },
+    "tie_break": "clear_modal",
+    "chosen": 12
+   },
+   "s_exit_n": {
+    "counts": {
+     "12": 5
+    },
+    "tie_break": "clear_modal",
+    "chosen": 12
+   },
+   "stop_mult": {
+    "counts": {
+     "5.0": 4,
+     "3.0": 1
+    },
+    "tie_break": "clear_modal",
+    "chosen": 5.0
+   },
+   "trail_mult": {
+    "counts": {
+     "4.0": 2,
+     "3.0": 3
+    },
+    "tie_break": "clear_modal",
+    "chosen": 3.0
+   },
+   "_allow_short": {
+    "n_windows_noshort": 0,
+    "n_windows": 5,
+    "rule": "majority(>50%) → allow_short=False",
+    "result": true
+   }
+  },
+  "ZECUSDT": {
+   "entry_n": {
+    "counts": {
+     "48": 2,
+     "24": 3
+    },
+    "tie_break": "clear_modal",
+    "chosen": 24
+   },
+   "exit_n": {
+    "counts": {
+     "12": 3,
+     "24": 1,
+     "18": 1
+    },
+    "tie_break": "clear_modal",
+    "chosen": 12
+   },
+   "s_entry_n": {
+    "counts": {
+     "12": 5
+    },
+    "tie_break": "clear_modal",
+    "chosen": 12
+   },
+   "s_exit_n": {
+    "counts": {
+     "12": 5
+    },
+    "tie_break": "clear_modal",
+    "chosen": 12
+   },
+   "stop_mult": {
+    "counts": {
+     "3.0": 4,
+     "5.0": 1
+    },
+    "tie_break": "clear_modal",
+    "chosen": 3.0
+   },
+   "trail_mult": {
+    "counts": {
+     "4.0": 3,
+     "3.0": 2
+    },
+    "tie_break": "clear_modal",
+    "chosen": 4.0
+   },
+   "_allow_short": {
+    "n_windows_noshort": 0,
+    "n_windows": 5,
+    "rule": "majority(>50%) → allow_short=False",
+    "result": true
+   }
+  }
+ },
+ "source": "research_v98_stage2.json",
+ "rules": [
+  "modal per-parameter (نه dict کامل)",
+  "tie-break 1: مقدار live v9.7 اگر در تساوی",
+  "tie-break 2: انتخاب پنجرهٔ آخر (most recent OOS)",
+  "allow_short=False فقط با اکثریت >50% پنجره‌ها"
+ ],
+ "schema": "v981-p0-4"
+}

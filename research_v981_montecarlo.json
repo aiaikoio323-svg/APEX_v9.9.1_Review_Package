@@ -1,0 +1,51 @@
+{
+ "base": {
+  "n_paths": 2000,
+  "block_len": 63,
+  "mode": "portfolio_contemporaneous_returns",
+  "final_p5": 2302.74180322848,
+  "final_p50": 63961.27851894448,
+  "final_p95": 3965971.8589022844,
+  "expected_shortfall_5pct": 1309.0363928140969,
+  "prob_loss_pct": 18.95,
+  "prob_hit_50pct": 10.8,
+  "prob_hit_40pct": 12.9,
+  "prob_hit_30pct": 14.5,
+  "mdd_p50_pct": 77.22364603001456,
+  "mdd_p95_pct": 94.3495585702483,
+  "underwater_p50_trades": 1780,
+  "underwater_p95_trades": 3923
+ },
+ "cost2x": {
+  "n_paths": 2000,
+  "block_len": 12,
+  "final_p5": 7822.172278194118,
+  "final_p50": 12421.870729987584,
+  "final_p95": 21527.846726369095,
+  "expected_shortfall_5pct": 7156.366360915933,
+  "prob_loss_pct": 23.35,
+  "prob_hit_50pct": 0.0,
+  "prob_hit_40pct": 0.6,
+  "prob_hit_30pct": 4.2,
+  "mdd_p50_pct": 20.386541031589907,
+  "mdd_p95_pct": 34.61370397862888,
+  "underwater_p50_trades": 75,
+  "underwater_p95_trades": 151
+ },
+ "cost3x": {
+  "n_paths": 2000,
+  "block_len": 12,
+  "final_p5": 6956.819282538165,
+  "final_p50": 11032.038870181394,
+  "final_p95": 19041.285319223916,
+  "expected_shortfall_5pct": 6372.363382223356,
+  "prob_loss_pct": 37.9,
+  "prob_hit_50pct": 0.15,
+  "prob_hit_40pct": 2.3,
+  "prob_hit_30pct": 11.7,
+  "mdd_p50_pct": 23.926674094484838,
+  "mdd_p95_pct": 39.82652567936973,
+  "underwater_p50_trades": 89,
+  "underwater_p95_trades": 154
+ }
+}

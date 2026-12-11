@@ -1,0 +1,37 @@
+{
+ "funding_z": {
+  "rows": 2617,
+  "first_day": 1568160000000,
+  "last_day": 1794182400000
+ },
+ "fng": {
+  "rows": 3205,
+  "first_day": 1517443200000,
+  "last_day": 1794614400000
+ },
+ "taker7": {
+  "rows": 3376,
+  "first_day": 1503014400000,
+  "last_day": 1794614400000
+ },
+ "tone7": {
+  "rows": 1387,
+  "first_day": 1609545600000,
+  "last_day": 1794441600000
+ },
+ "newsvol_z": {
+  "rows": 0,
+  "first_day": null,
+  "last_day": null
+ },
+ "addr_mom": {
+  "rows": 5597,
+  "first_day": 1309564800000,
+  "last_day": 1794528000000
+ },
+ "etf_flow": {
+  "rows": 726,
+  "first_day": 1704931200000,
+  "last_day": 1794182400000
+ }
+}

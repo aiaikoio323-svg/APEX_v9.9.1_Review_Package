@@ -1,0 +1,100 @@
+{
+ "release": "research-17-20-v2",
+ "generated": "2026-12-01",
+ "phase_range": "17..20",
+ "research_version": "phase20-v2-warmup",
+ "what_changed_vs_v1": [
+  "EMA200 علّی روی تاریخچهٔ کامل + برش در مرز (رفع warm-up)",
+  "قاعدهٔ صریح تساوی رأی: ۴-۴ → bear (قبلاً >= → bull)",
+  "assert n_symbols == 8 در تحلیل (زیرمجموعه → ValueError)",
+  "hash دادهٔ هر نماد در خروجی ثبت می‌شود",
+  "R5 با خروجی واقعی analyze() روی دادهٔ مصنوعی مرزی",
+  "تعداد ۲۰۰ روز warm-up از TRAIN حذف و گزارش شد"
+ ],
+ "phase20_test": {
+  "ok": 32,
+  "fail": 0,
+  "source": "test_v94_phase20_regression.py (این اجرا)"
+ },
+ "numbers": {
+  "train": {
+   "days": 1403,
+   "skipped_warmup": 200,
+   "n_symbols": 8,
+   "bull": {
+    "days": 651,
+    "mean_rho": 0.541,
+    "n_eff_index": 1.67
+   },
+   "bear": {
+    "days": 752,
+    "mean_rho": 0.667,
+    "n_eff_index": 1.41
+   },
+   "data_hashes": {
+    "ETHUSDT": "ba471194dd758fee",
+    "SOLUSDT": "0e2507bc70b5d814",
+    "XRPUSDT": "6f4500c615fa1bb1",
+    "BNBUSDT": "51cdaf11cae89979",
+    "ADAUSDT": "21da4f587463e140",
+    "TRXUSDT": "2df56db3bc700af1",
+    "DOGEUSDT": "bca51d7cb1c0ee4e",
+    "ZECUSDT": "53eca4343dc22a36"
+   }
+  },
+  "holdout": {
+   "days": 693,
+   "skipped_warmup": 0,
+   "n_symbols": 8,
+   "bull": {
+    "days": 256,
+    "mean_rho": 0.583,
+    "n_eff_index": 1.57
+   },
+   "bear": {
+    "days": 437,
+    "mean_rho": 0.62,
+    "n_eff_index": 1.5
+   },
+   "data_hashes": {
+    "ETHUSDT": "ba471194dd758fee",
+    "SOLUSDT": "0e2507bc70b5d814",
+    "XRPUSDT": "6f4500c615fa1bb1",
+    "BNBUSDT": "51cdaf11cae89979",
+    "ADAUSDT": "21da4f587463e140",
+    "TRXUSDT": "2df56db3bc700af1",
+    "DOGEUSDT": "bca51d7cb1c0ee4e",
+    "ZECUSDT": "53eca4343dc22a36"
+   }
+  },
+  "pattern_in_train": true,
+  "confirmed_in_holdout": false
+ },
+ "data_files_1d": {
+  "ETHUSDT": "ba471194dd758fee",
+  "SOLUSDT": "0e2507bc70b5d814",
+  "XRPUSDT": "6f4500c615fa1bb1",
+  "BNBUSDT": "51cdaf11cae89979",
+  "ADAUSDT": "21da4f587463e140",
+  "TRXUSDT": "2df56db3bc700af1",
+  "DOGEUSDT": "bca51d7cb1c0ee4e",
+  "ZECUSDT": "53eca4343dc22a36"
+ },
+ "code_files": {
+  "regime_corr_research.py": "33e3cfb2bbd31c20",
+  "test_v94_phase20_regression.py": "3aea1122fbc11f29",
+  "param_research.py": "2bcf346d39b6e26c",
+  "apex_core_v4.py": "e3195e8742f655c2",
+  "backtest_engine.py": "46d0060045ea29dc"
+ },
+ "interpretation_limits": [
+  "N_eff شاخص تقریبی مبتنی بر همبستگی متوسط است (فرض وزن برابر)؛ «تعداد دارایی مستقل واقعی» ادعا نمی‌شود.",
+  "همبستگی بالاتر در bear یک «تفسیر سازگار با داده» برای زیان متمرکز است؛ رابطهٔ علّی اثبات‌شده نه.",
+  "الگوی TRAIN (ρ_bear−ρ_bull≈0.126) در HOLDOUT جهت همسان داشت اما اختلاف (≈0.037) از آستانهٔ 0.05 اعلام‌شده عبور نکرد.",
+  "فاز ۲۰ توصیفی است؛ هیچ کانفیگ/گیت/قاعده‌ای از آن استخراج نشده (unchanged)."
+ ],
+ "reproduce": [
+  "python regime_corr_research.py   # بازتولید JSON",
+  "python test_v94_phase20_regression.py  # 32 چک"
+ ]
+}

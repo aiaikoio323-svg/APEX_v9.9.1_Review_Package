@@ -1,0 +1,34 @@
+{
+ "phase_status": {
+  "P0": "done",
+  "P1": "done 8/0",
+  "P2": "done 16/0",
+  "P3": "done 18/0",
+  "P4": "done 11/0",
+  "P5": "done 15/0",
+  "P6": "code-done, test-migration-incomplete (13/9)",
+  "P7..P12": "not-started",
+  "FINAL": "not-started"
+ },
+ "green_suites": [
+  "v99_p1 8/0",
+  "v99_p2 16/0",
+  "v99_p3 18/0",
+  "v99_p4 11/0",
+  "v99_p5 15/0",
+  "v981 43/0",
+  "directive3 38/0",
+  "phase4-reg 26/0",
+  "phase19 16/0",
+  "v93 29/0"
+ ],
+ "pending_suites": [
+  "v99_p6 13/9",
+  "phase1-reg F1 migration",
+  "v951 27/1"
+ ],
+ "strategy_params_changed": false,
+ "auto_live": "LOCKED",
+ "margin_live": "DISABLED (fail-closed)",
+ "real_orders_sent": 0
+}

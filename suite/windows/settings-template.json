@@ -1,0 +1,27 @@
+{
+ "public_key": "",
+ "private_key": "",
+ "token": "",
+ "auto_trade": false,
+ "dry_run": true,
+ "mode": "spot",
+ "risk_pct": 2.0,
+ "max_open_positions": 3,
+ "max_exposure_pct": 60.0,
+ "scan_interval_min": 30,
+ "assets": [
+  "BTCUSDT",
+  "ETHUSDT",
+  "SOLUSDT",
+  "XRPUSDT"
+ ],
+ "market_pref": "IRT",
+ "leverage": 1,
+ "tg_bot_token": "",
+ "tg_chat_id": "",
+ "report_hour": 23,
+ "report_min": 50,
+ "bale_token": "",
+ "bale_chat_id": "",
+ "bale_menu_hash": null
+}

@@ -1,0 +1,1185 @@
+{
+ "generated": "2026-12-09T18:10:10+0000",
+ "workspace_findings": [
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/RELEASE_MANIFEST.json",
+   "kind": "hex32_equals",
+   "line": 23
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/RELEASE_MANIFEST.json",
+   "kind": "hex32_equals",
+   "line": 24
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/RELEASE_MANIFEST.json",
+   "kind": "hex32_equals",
+   "line": 61
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/RELEASE_MANIFEST.json",
+   "kind": "hex32_equals",
+   "line": 62
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/RELEASE_MANIFEST.json",
+   "kind": "hex32_equals",
+   "line": 63
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/RELEASE_MANIFEST.json",
+   "kind": "hex32_equals",
+   "line": 64
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/RELEASE_MANIFEST.json",
+   "kind": "hex32_equals",
+   "line": 65
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/RELEASE_MANIFEST.json",
+   "kind": "hex32_equals",
+   "line": 66
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/RELEASE_MANIFEST.json",
+   "kind": "hex32_equals",
+   "line": 67
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/RELEASE_MANIFEST.json",
+   "kind": "hex32_equals",
+   "line": 68
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/RELEASE_MANIFEST.json",
+   "kind": "hex32_equals",
+   "line": 69
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/RELEASE_MANIFEST.json",
+   "kind": "hex32_equals",
+   "line": 70
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/RELEASE_MANIFEST.json",
+   "kind": "hex32_equals",
+   "line": 71
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/RELEASE_MANIFEST.json",
+   "kind": "hex32_equals",
+   "line": 72
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/RELEASE_MANIFEST.json",
+   "kind": "hex32_equals",
+   "line": 73
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/RELEASE_MANIFEST.json",
+   "kind": "hex32_equals",
+   "line": 74
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/REMEDIATION_PLAN_v99.json",
+   "kind": "hex32_equals",
+   "line": 242
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/REMEDIATION_PLAN_v99.json",
+   "kind": "hex32_equals",
+   "line": 243
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/holdout_ledger.json",
+   "kind": "hex32_equals",
+   "line": 6
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/holdout_ledger.json",
+   "kind": "hex32_equals",
+   "line": 7
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/holdout_ledger.json",
+   "kind": "hex32_equals",
+   "line": 51
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/holdout_ledger.json",
+   "kind": "hex32_equals",
+   "line": 52
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 7
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 11
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 15
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 19
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 23
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 27
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 31
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 35
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 39
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 43
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 47
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 51
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 55
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 59
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 63
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 67
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 71
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 75
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 79
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 83
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 87
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 91
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 95
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 99
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 103
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 107
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 111
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 115
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 119
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 123
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 127
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 131
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 135
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 139
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 143
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 147
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 151
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 155
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 159
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 163
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 167
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 171
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 175
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 179
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 183
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 187
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 191
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 195
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 199
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 203
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 207
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 211
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 215
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 219
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 223
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 227
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 231
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 235
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 239
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 243
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 247
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 251
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 255
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 259
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 263
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 267
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 271
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 275
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 279
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 283
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 287
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 291
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 295
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 299
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 303
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 307
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 311
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 315
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 319
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 323
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 327
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 331
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 335
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 339
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 343
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 347
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 351
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 355
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 359
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 363
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 367
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 371
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 375
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 379
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 383
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 387
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 391
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 395
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 399
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 403
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 407
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 411
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 415
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 419
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 423
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 427
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 431
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 435
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 439
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 443
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 447
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 451
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 455
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 459
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 463
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 467
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 471
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 475
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 479
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 483
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 487
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 491
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 495
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 499
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 503
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 507
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 511
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 515
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 519
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 523
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 527
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 531
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 535
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 539
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 543
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 547
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 551
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 555
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 559
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 563
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 567
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 571
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 575
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 579
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 583
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 587
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 591
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 595
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 599
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 603
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 607
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 611
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 615
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 619
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 623
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 627
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 631
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 635
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 639
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 643
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 647
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 651
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 655
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 659
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 663
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 667
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 671
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 675
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 679
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 683
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 687
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 691
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 695
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 699
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 703
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 707
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 711
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 715
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 719
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 723
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 727
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 731
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 735
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 739
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 743
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/MANIFEST_V99.json",
+   "kind": "hex32_equals",
+   "line": 747
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/test_bale_state/settings.json",
+   "kind": "hex32_equals",
+   "line": 5
+  },
+  {
+   "where": "work_v94/APEX_v9_4_PHASE1/test_bale_state/settings.json",
+   "kind": "hex32_equals",
+   "line": 6
+  },
+  {
+   "where": "scripts/set_gh_secrets.py",
+   "kind": "nobitex_token",
+   "line": 14
+  },
+  {
+   "where": "scripts/set_gh_secrets.py",
+   "kind": "github",
+   "line": 14
+  },
+  {
+   "where": "scripts/nobitex_v7/test_bale_state/settings.json",
+   "kind": "hex32_equals",
+   "line": 5
+  },
+  {
+   "where": "scripts/nobitex_v7/test_bale_state/settings.json",
+   "kind": "hex32_equals",
+   "line": 6
+  },
+  {
+   "where": ".next/dev/prerender-manifest.json",
+   "kind": "hex32_equals",
+   "line": 7
+  },
+  {
+   "where": ".next/dev/prerender-manifest.json",
+   "kind": "hex32_equals",
+   "line": 8
+  },
+  {
+   "where": ".next/dev/prerender-manifest.json",
+   "kind": "hex32_equals",
+   "line": 9
+  },
+  {
+   "where": ".next/dev/cache/config.json",
+   "kind": "hex32_equals",
+   "line": 4
+  },
+  {
+   "where": ".next/dev/cache/config.json",
+   "kind": "hex32_equals",
+   "line": 5
+  },
+  {
+   "where": "data/context_v6/fetch_log.json",
+   "kind": "hex32_equals",
+   "line": 8
+  },
+  {
+   "where": "data/context_v6/fetch_log.json",
+   "kind": "hex32_equals",
+   "line": 14
+  },
+  {
+   "where": "data/context_v6/fetch_log.json",
+   "kind": "hex32_equals",
+   "line": 20
+  },
+  {
+   "where": "data/context_v6/fetch_log.json",
+   "kind": "hex32_equals",
+   "line": 26
+  },
+  {
+   "where": "data/context_v6/fetch_log.json",
+   "kind": "hex32_equals",
+   "line": 32
+  },
+  {
+   "where": "data/context_v6/fetch_log.json",
+   "kind": "hex32_equals",
+   "line": 38
+  },
+  {
+   "where": "data/nobitex/docs-api/source/includes/_auth.md",
+   "kind": "hex32_equals",
+   "line": 33
+  },
+  {
+   "where": "data/nobitex/docs-api/source/includes/_user_data.md",
+   "kind": "hex32_equals",
+   "line": 82
+  },
+  {
+   "where": "data/nobitex/docs-api/source/includes/_user_data.md",
+   "kind": "hex32_equals",
+   "line": 612
+  },
+  {
+   "where": "data/nobitex/docs-api/source/includes/_websocket.md",
+   "kind": "jwt",
+   "line": 114
+  },
+  {
+   "where": "data/nobitex/docs-api/source/includes/internal/_gift.md",
+   "kind": "hex32_equals",
+   "line": 466
+  },
+  {
+   "where": "data/nobitex/docs-api/source/includes/internal/_gift.md",
+   "kind": "hex32_equals",
+   "line": 488
+  },
+  {
+   "where": "data/nobitex/docs-api/source/includes/internal/_wallet_invoice.md",
+   "kind": "hex32_equals",
+   "line": 71
+  },
+  {
+   "where": "data/nobitex/docs-api/source/includes/internal/_wallet_invoice.md",
+   "kind": "hex32_equals",
+   "line": 119
+  }
+ ],
+ "git_history_findings": [],
+ "env_status": {
+  "tracked_in_git": false,
+  "in_delivery_zip": false
+ },
+ "redaction_client_ok": true,
+ "notes": [
+  "کلاینت در مسیر دیگری"
+ ],
+ "actions_taken": {
+  "github_pat": "توکن gh*p فعال در scripts/set_gh_secrets.py + تاریخچهٔ git (2 کامیت). فایل sanitize شد (توکن→env). ⚠️ REVOLVE دستی از GitHub Settings لازم — API خودکار اجازه نمی‌دهد. URL دقیق: https://github.com/settings/tokens",
+  "env_file": "untrack از git index (git rm --cached) + .gitignore؛ فایل محلی حفظ شد؛ در ZIP تحویلی نبود.",
+  "git_history": "تاریخچهٔ ۴۲ کامیتِ کد اسکن شد؛ فقط همین فایل توکن داشت. پاک‌سازی تاریخچه (filter-repo) به کاربر واگذار شد چون ری‌رایت force-push است.",
+  "hash_like_230": "هش‌های SHA256 (مانیفست/لجر) — false-positive، حساس نیستند."
+ }
+}

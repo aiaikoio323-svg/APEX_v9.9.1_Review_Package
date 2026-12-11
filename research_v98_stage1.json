@@ -1,0 +1,852 @@
+{
+ "BTCUSDT": {
+  "oos_trades": 40,
+  "oos_metrics": {
+   "symbol": "BTCUSDT",
+   "bars": 41,
+   "trades": 40,
+   "equity0": 10000.0,
+   "equity_final": 11320.799361841666,
+   "total_return_pct": 13.207993618416669,
+   "years": 5.258955053616244,
+   "cagr_pct": 2.387002490963508,
+   "max_drawdown_pct": 5.827148552834506,
+   "mdd_peak_ts": 1532649600000,
+   "mdd_trough_ts": 1577217600000,
+   "periods_per_year": 22,
+   "sharpe": 0.6948155147201482,
+   "sortino": 1.5604680426604889,
+   "calmar": 0.4096347414727218,
+   "profit_factor": 1.6570947393484632,
+   "expectancy": 35.3614816913294,
+   "win_rate_pct": 35.0,
+   "avg_r": 0.14979940142466297,
+   "median_r": -0.27005403200133354,
+   "exposure_pct": 2658.5365853658536,
+   "turnover_x": 9.879557572435202,
+   "fee_paid": 199.2048155318891,
+   "longest_dd_hours": 21888.0,
+   "best_trade": 1045.6329029012816,
+   "worst_trade": -240.22646172650082,
+   "period_start": "2018-06-30",
+   "period_end": "2023-10-03"
+  },
+  "windows": [
+   {
+    "is_score": 23.458262321704694,
+    "chosen": {
+     "entry_n": 42,
+     "exit_n": 12,
+     "s_entry_n": 8,
+     "s_exit_n": 8
+    },
+    "chosen_engine_kw": null
+   },
+   {
+    "is_score": 39.76725564190018,
+    "chosen": {
+     "entry_n": 36,
+     "exit_n": 18,
+     "s_entry_n": 8,
+     "s_exit_n": 8
+    },
+    "chosen_engine_kw": null
+   },
+   {
+    "is_score": 9.491659828966426,
+    "chosen": {
+     "entry_n": 24,
+     "exit_n": 18,
+     "s_entry_n": 8,
+     "s_exit_n": 8
+    },
+    "chosen_engine_kw": null
+   },
+   {
+    "is_score": 6.854868996889674,
+    "chosen": {
+     "entry_n": 30,
+     "exit_n": 24,
+     "s_entry_n": 8,
+     "s_exit_n": 8
+    },
+    "chosen_engine_kw": null
+   },
+   {
+    "is_score": 9.76258936310941,
+    "chosen": {
+     "entry_n": 24,
+     "exit_n": 12,
+     "s_entry_n": 8,
+     "s_exit_n": 8
+    },
+    "chosen_engine_kw": null
+   }
+  ]
+ },
+ "ETHUSDT": {
+  "oos_trades": 39,
+  "oos_metrics": {
+   "symbol": "ETHUSDT",
+   "bars": 40,
+   "trades": 39,
+   "equity0": 10000.0,
+   "equity_final": 10906.34682858695,
+   "total_return_pct": 9.063468285869503,
+   "years": 5.251654118183892,
+   "cagr_pct": 1.665768955476854,
+   "max_drawdown_pct": 9.049831445317832,
+   "mdd_peak_ts": 1530547200000,
+   "mdd_trough_ts": 1577808000000,
+   "periods_per_year": 29,
+   "sharpe": 0.5324135602107546,
+   "sortino": 1.0424497463561784,
+   "calmar": 0.18406629621137124,
+   "profit_factor": 1.358458807376183,
+   "expectancy": 24.22248194919103,
+   "win_rate_pct": 41.02564102564103,
+   "avg_r": 0.1305973902324577,
+   "median_r": -0.33154742891142136,
+   "exposure_pct": 2412.5,
+   "turnover_x": 9.08176553494717,
+   "fee_paid": 182.76275024520703,
+   "longest_dd_hours": 21916.0,
+   "best_trade": 1247.0182610806662,
+   "worst_trade": -360.82189106294373,
+   "period_start": "2018-07-02",
+   "period_end": "2023-10-02"
+  },
+  "windows": [
+   {
+    "is_score": 30.205495900969925,
+    "chosen": {
+     "entry_n": 36,
+     "exit_n": 12,
+     "s_entry_n": 8,
+     "s_exit_n": 8
+    },
+    "chosen_engine_kw": null
+   },
+   {
+    "is_score": 34.02960926554266,
+    "chosen": {
+     "entry_n": 30,
+     "exit_n": 12,
+     "s_entry_n": 8,
+     "s_exit_n": 8
+    },
+    "chosen_engine_kw": null
+   },
+   {
+    "is_score": 27.229806337618378,
+    "chosen": {
+     "entry_n": 30,
+     "exit_n": 12,
+     "s_entry_n": 8,
+     "s_exit_n": 8
+    },
+    "chosen_engine_kw": null
+   },
+   {
+    "is_score": 2.5847301458574057,
+    "chosen": {
+     "entry_n": 42,
+     "exit_n": 24,
+     "s_entry_n": 8,
+     "s_exit_n": 8
+    },
+    "chosen_engine_kw": null
+   },
+   {
+    "is_score": 4.444044445802131,
+    "chosen": {
+     "entry_n": 48,
+     "exit_n": 12,
+     "s_entry_n": 8,
+     "s_exit_n": 8
+    },
+    "chosen_engine_kw": null
+   }
+  ]
+ },
+ "SOLUSDT": {
+  "oos_trades": 26,
+  "oos_metrics": {
+   "symbol": "SOLUSDT",
+   "bars": 27,
+   "trades": 26,
+   "equity0": 10000.0,
+   "equity_final": 10986.633498095798,
+   "total_return_pct": 9.86633498095799,
+   "years": 3.1143052703627654,
+   "cagr_pct": 3.0674639607506826,
+   "max_drawdown_pct": 9.23979983381108,
+   "mdd_peak_ts": 1620187200000,
+   "mdd_trough_ts": 1685980800000,
+   "periods_per_year": 23,
+   "sharpe": 0.7801485799995801,
+   "sortino": 1.59123543113321,
+   "calmar": 0.3319838108966334,
+   "profit_factor": 1.5971746439684205,
+   "expectancy": 37.97217498752448,
+   "win_rate_pct": 38.46153846153846,
+   "avg_r": 0.1742021920732092,
+   "median_r": -0.24402305786753503,
+   "exposure_pct": 3196.296296296296,
+   "turnover_x": 5.36505484136217,
+   "fee_paid": 108.3967701470661,
+   "longest_dd_hours": 19972.0,
+   "best_trade": 722.8853420973961,
+   "worst_trade": -229.11028705131622,
+   "period_start": "2021-02-19",
+   "period_end": "2024-04-02"
+  },
+  "windows": [
+   {
+    "is_score": 35.66037573313401,
+    "chosen": {
+     "entry_n": 42,
+     "exit_n": 24,
+     "s_entry_n": 8,
+     "s_exit_n": 8
+    },
+    "chosen_engine_kw": null
+   },
+   {
+    "is_score": 90.48316330410313,
+    "chosen": {
+     "entry_n": 30,
+     "exit_n": 18,
+     "s_entry_n": 8,
+     "s_exit_n": 8
+    },
+    "chosen_engine_kw": null
+   },
+   {
+    "is_score": 16.630945437584653,
+    "chosen": {
+     "entry_n": 30,
+     "exit_n": 18,
+     "s_entry_n": 8,
+     "s_exit_n": 8
+    },
+    "chosen_engine_kw": null
+   },
+   {
+    "is_score": 23.4079658264815,
+    "chosen": {
+     "entry_n": 30,
+     "exit_n": 18,
+     "s_entry_n": 8,
+     "s_exit_n": 8
+    },
+    "chosen_engine_kw": null
+   },
+   {
+    "is_score": 63.91732737171887,
+    "chosen": {
+     "entry_n": 30,
+     "exit_n": 18,
+     "s_entry_n": 8,
+     "s_exit_n": 8
+    },
+    "chosen_engine_kw": null
+   }
+  ]
+ },
+ "XRPUSDT": {
+  "oos_trades": 40,
+  "oos_metrics": {
+   "symbol": "XRPUSDT",
+   "bars": 41,
+   "trades": 40,
+   "equity0": 10000.0,
+   "equity_final": 10043.279357353505,
+   "total_return_pct": 0.43279357353505077,
+   "years": 4.717316906228611,
+   "cagr_pct": 0.09158966070488272,
+   "max_drawdown_pct": 9.3729746514901,
+   "mdd_peak_ts": 1628784000000,
+   "mdd_trough_ts": 1697544000000,
+   "periods_per_year": 26,
+   "sharpe": 0.07361566517414168,
+   "sortino": 0.12387892477619392,
+   "calmar": 0.009771674853545236,
+   "profit_factor": 1.0248524227403417,
+   "expectancy": 1.4302271041455827,
+   "win_rate_pct": 32.5,
+   "avg_r": 0.05745445024598143,
+   "median_r": -0.32385166007799526,
+   "exposure_pct": 2163.4146341463415,
+   "turnover_x": 8.242301106700106,
+   "fee_paid": 165.06829951768563,
+   "longest_dd_hours": 20272.0,
+   "best_trade": 500.64382815404673,
+   "worst_trade": -167.74433954199316,
+   "period_start": "2019-02-18",
+   "period_end": "2023-11-07"
+  },
+  "windows": [
+   {
+    "is_score": 22.610487140509015,
+    "chosen": {
+     "entry_n": 30,
+     "exit_n": 12,
+     "s_entry_n": 8,
+     "s_exit_n": 8
+    },
+    "chosen_engine_kw": null
+   },
+   {
+    "is_score": 7.035328510844563,
+    "chosen": {
+     "entry_n": 42,
+     "exit_n": 12,
+     "s_entry_n": 8,
+     "s_exit_n": 8
+    },
+    "chosen_engine_kw": null
+   },
+   {
+    "is_score": 103.46320898098371,
+    "chosen": {
+     "entry_n": 24,
+     "exit_n": 12,
+     "s_entry_n": 8,
+     "s_exit_n": 8
+    },
+    "chosen_engine_kw": null
+   },
+   {
+    "is_score": 5.529124021715259,
+    "chosen": {
+     "entry_n": 42,
+     "exit_n": 12,
+     "s_entry_n": 8,
+     "s_exit_n": 8
+    },
+    "chosen_engine_kw": null
+   },
+   {
+    "is_score": 12.73897482109303,
+    "chosen": {
+     "entry_n": 24,
+     "exit_n": 18,
+     "s_entry_n": 8,
+     "s_exit_n": 8
+    },
+    "chosen_engine_kw": null
+   }
+  ]
+ },
+ "BNBUSDT": {
+  "oos_trades": 47,
+  "oos_metrics": {
+   "symbol": "BNBUSDT",
+   "bars": 48,
+   "trades": 47,
+   "equity0": 10000.0,
+   "equity_final": 14440.660005265154,
+   "total_return_pct": 44.406600052651534,
+   "years": 5.105179101072325,
+   "cagr_pct": 7.463215759845232,
+   "max_drawdown_pct": 7.714207687658145,
+   "mdd_peak_ts": 1536955200000,
+   "mdd_trough_ts": 1577764800000,
+   "periods_per_year": 33,
+   "sharpe": 1.3674449877322785,
+   "sortino": 5.598894155103636,
+   "calmar": 0.9674636802669351,
+   "profit_factor": 3.3641714598987695,
+   "expectancy": 98.81804990931816,
+   "win_rate_pct": 44.680851063829785,
+   "avg_r": 0.3873432234002425,
+   "median_r": -0.19397329912969738,
+   "exposure_pct": 1602.0833333333333,
+   "turnover_x": 10.964019835049442,
+   "fee_paid": 224.14899404076758,
+   "longest_dd_hours": 20976.0,
+   "best_trade": 2122.8289186981974,
+   "worst_trade": -207.57993339746488,
+   "period_start": "2018-09-14",
+   "period_end": "2023-10-23"
+  },
+  "windows": [
+   {
+    "is_score": 30.76493839371588,
+    "chosen": {
+     "entry_n": 24,
+     "exit_n": 12,
+     "s_entry_n": 8,
+     "s_exit_n": 8
+    },
+    "chosen_engine_kw": null
+   },
+   {
+    "is_score": 21.5646156883643,
+    "chosen": {
+     "entry_n": 30,
+     "exit_n": 12,
+     "s_entry_n": 8,
+     "s_exit_n": 8
+    },
+    "chosen_engine_kw": null
+   },
+   {
+    "is_score": -2.5817720929858012,
+    "chosen": {
+     "entry_n": 42,
+     "exit_n": 12,
+     "s_entry_n": 8,
+     "s_exit_n": 8
+    },
+    "chosen_engine_kw": null
+   },
+   {
+    "is_score": 9.384537170064666,
+    "chosen": {
+     "entry_n": 36,
+     "exit_n": 12,
+     "s_entry_n": 8,
+     "s_exit_n": 8
+    },
+    "chosen_engine_kw": null
+   },
+   {
+    "is_score": 4.674462236301591,
+    "chosen": {
+     "entry_n": 48,
+     "exit_n": 12,
+     "s_entry_n": 8,
+     "s_exit_n": 8
+    },
+    "chosen_engine_kw": null
+   }
+  ]
+ },
+ "ADAUSDT": {
+  "oos_trades": 53,
+  "oos_metrics": {
+   "symbol": "ADAUSDT",
+   "bars": 54,
+   "trades": 53,
+   "equity0": 10000.0,
+   "equity_final": 12036.467933172744,
+   "total_return_pct": 20.36467933172743,
+   "years": 4.769792379648642,
+   "cagr_pct": 3.9625320685207743,
+   "max_drawdown_pct": 12.318279556270179,
+   "mdd_peak_ts": 1629835200000,
+   "mdd_trough_ts": 1695297600000,
+   "periods_per_year": 44,
+   "sharpe": 1.1082051513309898,
+   "sortino": 1.8457074172268408,
+   "calmar": 0.3216790177897683,
+   "profit_factor": 1.619382125319495,
+   "expectancy": 39.18332030807752,
+   "win_rate_pct": 43.39622641509434,
+   "avg_r": 0.23059691845657718,
+   "median_r": -0.1827388723495872,
+   "exposure_pct": 1651.851851851852,
+   "turnover_x": 12.283866598758005,
+   "fee_paid": 248.00205000148966,
+   "longest_dd_hours": 12580.0,
+   "best_trade": 681.087045213257,
+   "worst_trade": -362.7118172737357,
+   "period_start": "2019-02-08",
+   "period_end": "2023-11-16"
+  },
+  "windows": [
+   {
+    "is_score": 13.854754683071736,
+    "chosen": {
+     "entry_n": 30,
+     "exit_n": 12,
+     "s_entry_n": 8,
+     "s_exit_n": 8
+    },
+    "chosen_engine_kw": null
+   },
+   {
+    "is_score": 2.9699035819684916,
+    "chosen": {
+     "entry_n": 48,
+     "exit_n": 18,
+     "s_entry_n": 8,
+     "s_exit_n": 8
+    },
+    "chosen_engine_kw": null
+   },
+   {
+    "is_score": 30.197312677591803,
+    "chosen": {
+     "entry_n": 48,
+     "exit_n": 12,
+     "s_entry_n": 8,
+     "s_exit_n": 8
+    },
+    "chosen_engine_kw": null
+   },
+   {
+    "is_score": 11.429813255348819,
+    "chosen": {
+     "entry_n": 48,
+     "exit_n": 12,
+     "s_entry_n": 8,
+     "s_exit_n": 8
+    },
+    "chosen_engine_kw": null
+   },
+   {
+    "is_score": 8.780857656091069,
+    "chosen": {
+     "entry_n": 24,
+     "exit_n": 12,
+     "s_entry_n": 8,
+     "s_exit_n": 8
+    },
+    "chosen_engine_kw": null
+   }
+  ]
+ },
+ "DOGEUSDT": {
+  "oos_trades": 36,
+  "oos_metrics": {
+   "symbol": "DOGEUSDT",
+   "bars": 37,
+   "trades": 36,
+   "equity0": 10000.0,
+   "equity_final": 11100.882525532092,
+   "total_return_pct": 11.00882525532092,
+   "years": 3.88683550079854,
+   "cagr_pct": 2.7234319453483424,
+   "max_drawdown_pct": 3.739253268850263,
+   "mdd_peak_ts": 1611864000000,
+   "mdd_trough_ts": 1617796800000,
+   "periods_per_year": 27,
+   "sharpe": 0.918869499442722,
+   "sortino": 1.8583552101560272,
+   "calmar": 0.728335779776088,
+   "profit_factor": 1.6724885999749235,
+   "expectancy": 31.168309017218974,
+   "win_rate_pct": 38.888888888888886,
+   "avg_r": 0.1521587254789047,
+   "median_r": -0.2285068204940764,
+   "exposure_pct": 1367.5675675675675,
+   "turnover_x": 5.17100484686061,
+   "fee_paid": 104.6468028646968,
+   "longest_dd_hours": 8504.0,
+   "best_trade": 583.4162873317691,
+   "worst_trade": -198.4262510244849,
+   "period_start": "2020-03-03",
+   "period_end": "2024-01-22"
+  },
+  "windows": [
+   {
+    "is_score": 11.743362626403053,
+    "chosen": {
+     "entry_n": 36,
+     "exit_n": 12,
+     "s_entry_n": 8,
+     "s_exit_n": 8
+    },
+    "chosen_engine_kw": null
+   },
+   {
+    "is_score": 28.042222722179112,
+    "chosen": {
+     "entry_n": 24,
+     "exit_n": 12,
+     "s_entry_n": 8,
+     "s_exit_n": 8
+    },
+    "chosen_engine_kw": null
+   },
+   {
+    "is_score": -1.9931454682491911,
+    "chosen": {
+     "entry_n": 30,
+     "exit_n": 12,
+     "s_entry_n": 8,
+     "s_exit_n": 8
+    },
+    "chosen_engine_kw": null
+   },
+   {
+    "is_score": 7.507391677432884,
+    "chosen": {
+     "entry_n": 36,
+     "exit_n": 12,
+     "s_entry_n": 8,
+     "s_exit_n": 8
+    },
+    "chosen_engine_kw": null
+   },
+   {
+    "is_score": -9.219590894429086,
+    "chosen": {
+     "entry_n": 30,
+     "exit_n": 12,
+     "s_entry_n": 8,
+     "s_exit_n": 8
+    },
+    "chosen_engine_kw": null
+   }
+  ]
+ },
+ "TRXUSDT": {
+  "oos_trades": 43,
+  "oos_metrics": {
+   "symbol": "TRXUSDT",
+   "bars": 44,
+   "trades": 43,
+   "equity0": 10000.0,
+   "equity_final": 9928.787033604774,
+   "total_return_pct": -0.7121296639522545,
+   "years": 4.681724845995893,
+   "cagr_pct": -0.15253613232864005,
+   "max_drawdown_pct": 5.819975166051431,
+   "mdd_peak_ts": 1631016000000,
+   "mdd_trough_ts": 1693252800000,
+   "periods_per_year": 29,
+   "sharpe": -0.022940204231112288,
+   "sortino": -0.03105601802217265,
+   "calmar": -0.026209069278920718,
+   "profit_factor": 0.9816938338808309,
+   "expectancy": -1.041027300330765,
+   "win_rate_pct": 39.53488372093023,
+   "avg_r": 0.05156472710221432,
+   "median_r": -0.16368722059809548,
+   "exposure_pct": 2570.4545454545455,
+   "turnover_x": 9.273745662781115,
+   "fee_paid": 185.61576484655464,
+   "longest_dd_hours": 21128.0,
+   "best_trade": 493.53052263155183,
+   "worst_trade": -181.01515713136544,
+   "period_start": "2019-03-23",
+   "period_end": "2023-11-27"
+  },
+  "windows": [
+   {
+    "is_score": 19.320522337015376,
+    "chosen": {
+     "entry_n": 24,
+     "exit_n": 18,
+     "s_entry_n": 8,
+     "s_exit_n": 8
+    },
+    "chosen_engine_kw": null
+   },
+   {
+    "is_score": -0.09790111497397502,
+    "chosen": {
+     "entry_n": 42,
+     "exit_n": 12,
+     "s_entry_n": 8,
+     "s_exit_n": 8
+    },
+    "chosen_engine_kw": null
+   },
+   {
+    "is_score": 19.910203963603436,
+    "chosen": {
+     "entry_n": 48,
+     "exit_n": 12,
+     "s_entry_n": 8,
+     "s_exit_n": 8
+    },
+    "chosen_engine_kw": null
+   },
+   {
+    "is_score": 2.833714535832299,
+    "chosen": {
+     "entry_n": 42,
+     "exit_n": 18,
+     "s_entry_n": 16,
+     "s_exit_n": 8
+    },
+    "chosen_engine_kw": null
+   },
+   {
+    "is_score": 2.0238408705422817,
+    "chosen": {
+     "entry_n": 24,
+     "exit_n": 24,
+     "s_entry_n": 8,
+     "s_exit_n": 8
+    },
+    "chosen_engine_kw": null
+   }
+  ]
+ },
+ "ZECUSDT": {
+  "oos_trades": 37,
+  "oos_metrics": {
+   "symbol": "ZECUSDT",
+   "bars": 38,
+   "trades": 37,
+   "equity0": 10000.0,
+   "equity_final": 11797.816151918845,
+   "total_return_pct": 17.97816151918845,
+   "years": 4.064795801962126,
+   "cagr_pct": 4.1511964952375635,
+   "max_drawdown_pct": 9.652607762405374,
+   "mdd_peak_ts": 1644422400000,
+   "mdd_trough_ts": 1703851200000,
+   "periods_per_year": 38,
+   "sharpe": 0.9773974488537688,
+   "sortino": 2.544035294179861,
+   "calmar": 0.43005958570133684,
+   "profit_factor": 1.7286109276950747,
+   "expectancy": 49.44151114919162,
+   "win_rate_pct": 35.13513513513514,
+   "avg_r": 0.23544757571147387,
+   "median_r": -0.2166871325859883,
+   "exposure_pct": 2563.157894736842,
+   "turnover_x": 8.005930695107901,
+   "fee_paid": 162.11005987455266,
+   "longest_dd_hours": 10256.0,
+   "best_trade": 1403.6264638151836,
+   "worst_trade": -227.11478988703888,
+   "period_start": "2019-12-05",
+   "period_end": "2023-12-29"
+  },
+  "windows": [
+   {
+    "is_score": 13.768171335528102,
+    "chosen": {
+     "entry_n": 48,
+     "exit_n": 12,
+     "s_entry_n": 8,
+     "s_exit_n": 8
+    },
+    "chosen_engine_kw": null
+   },
+   {
+    "is_score": 11.701117030318642,
+    "chosen": {
+     "entry_n": 24,
+     "exit_n": 24,
+     "s_entry_n": 8,
+     "s_exit_n": 8
+    },
+    "chosen_engine_kw": null
+   },
+   {
+    "is_score": 17.905896093676475,
+    "chosen": {
+     "entry_n": 24,
+     "exit_n": 24,
+     "s_entry_n": 8,
+     "s_exit_n": 8
+    },
+    "chosen_engine_kw": null
+   },
+   {
+    "is_score": -7.493050137869983,
+    "chosen": {
+     "entry_n": 24,
+     "exit_n": 12,
+     "s_entry_n": 8,
+     "s_exit_n": 8
+    },
+    "chosen_engine_kw": null
+   },
+   {
+    "is_score": -11.047719836023894,
+    "chosen": {
+     "entry_n": 48,
+     "exit_n": 18,
+     "s_entry_n": 8,
+     "s_exit_n": 8
+    },
+    "chosen_engine_kw": null
+   }
+  ]
+ },
+ "PAXGUSDT": {
+  "oos_trades": 25,
+  "oos_metrics": {
+   "symbol": "PAXGUSDT",
+   "bars": 26,
+   "trades": 25,
+   "equity0": 10000.0,
+   "equity_final": 9797.803876495276,
+   "total_return_pct": -2.0219612350472427,
+   "years": 3.0668491900524755,
+   "cagr_pct": -0.663839318006787,
+   "max_drawdown_pct": 3.4752192869237293,
+   "mdd_peak_ts": 1616011200000,
+   "mdd_trough_ts": 1709251200000,
+   "periods_per_year": 26,
+   "sharpe": -1.0418752664134887,
+   "sortino": -1.3324153010422397,
+   "calmar": -0.19102084306007025,
+   "profit_factor": 0.6005067262507477,
+   "expectancy": -8.059598334117098,
+   "win_rate_pct": 24.0,
+   "avg_r": -0.22405518526775256,
+   "median_r": -0.29581326068349906,
+   "exposure_pct": 2969.230769230769,
+   "turnover_x": 6.223313911379592,
+   "fee_paid": 124.38917744668561,
+   "longest_dd_hours": 26692.0,
+   "best_trade": 105.08472434388914,
+   "worst_trade": -51.1118298552289,
+   "period_start": "2021-03-17",
+   "period_end": "2024-04-11"
+  },
+  "windows": [
+   {
+    "is_score": -1.8607488850575504,
+    "chosen": {
+     "entry_n": 24,
+     "exit_n": 12,
+     "s_entry_n": 8,
+     "s_exit_n": 8
+    },
+    "chosen_engine_kw": null
+   },
+   {
+    "is_score": 0.47073680897813386,
+    "chosen": {
+     "entry_n": 24,
+     "exit_n": 18,
+     "s_entry_n": 8,
+     "s_exit_n": 8
+    },
+    "chosen_engine_kw": null
+   },
+   {
+    "is_score": -4.10074068267191,
+    "chosen": {
+     "entry_n": 24,
+     "exit_n": 24,
+     "s_entry_n": 8,
+     "s_exit_n": 8
+    },
+    "chosen_engine_kw": null
+   },
+   {
+    "is_score": -1.4795604542979457,
+    "chosen": {
+     "entry_n": 48,
+     "exit_n": 12,
+     "s_entry_n": 8,
+     "s_exit_n": 8
+    },
+    "chosen_engine_kw": null
+   },
+   {
+    "is_score": 1.8404812756189548,
+    "chosen": {
+     "entry_n": 24,
+     "exit_n": 18,
+     "s_entry_n": 8,
+     "s_exit_n": 8
+    },
+    "chosen_engine_kw": null
+   }
+  ]
+ }
+}

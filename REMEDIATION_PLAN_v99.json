@@ -1,0 +1,361 @@
+{
+ "inventory": {
+  "source": [
+   "advisor_card.py",
+   "advisory.py",
+   "apex_config.py",
+   "apex_core_v4.py",
+   "apex_runner.py",
+   "apex_terminal_v7.py",
+   "auto_trader.py",
+   "backtest_cli.py",
+   "backtest_engine.py",
+   "backtest_metrics.py",
+   "bale_bot.py",
+   "build_final_cfg.py",
+   "build_research_manifest.py",
+   "crypto_test_key.py",
+   "daily_reporter.py",
+   "data_hub.py",
+   "deep_analysis.py",
+   "diagnose_keys.py",
+   "evidence_watchdog.py",
+   "execution_sm.py",
+   "fuzz_v94_phase10_soak.py",
+   "long_gate_research.py",
+   "long_gate_v2_research.py",
+   "make_windows_package.py",
+   "monte_carlo.py",
+   "nobitex_client.py",
+   "param_research.py",
+   "phase13_account_status.py",
+   "phase13_margin_probe.py",
+   "phase13_watch_and_trade.py",
+   "portfolio_advisor.py",
+   "portfolio_engine.py",
+   "preset_settings.py",
+   "probe_matrix.py",
+   "pytest_collect_check.py",
+   "refresh_candles.py",
+   "regime_corr_research.py",
+   "research_v981_holdout.py",
+   "research_v981_montecarlo.py",
+   "research_v98_harness.py",
+   "research_v98_stage3_ctx.py",
+   "research_v98_stage4_holdout.py",
+   "research_v98_stage5_mc.py",
+   "run_regression.py",
+   "short_gate_research.py",
+   "soak_v94_phase11_long.py",
+   "sweep_readonly.py",
+   "test_advisor_card.py",
+   "test_bale_bot.py",
+   "test_common_v94.py",
+   "test_daily_reporter.py",
+   "test_daily_reporter_offline.py",
+   "test_data_hub.py",
+   "test_data_hub_offline.py",
+   "test_gui_v7.py",
+   "test_private_key_claim.py",
+   "test_runner_events.py",
+   "test_services.py",
+   "test_v7_integration.py",
+   "test_v92_regression.py",
+   "test_v93_regression.py",
+   "test_v94_phase10_regression.py",
+   "test_v94_phase11_regression.py",
+   "test_v94_phase12_regression.py",
+   "test_v94_phase13_regression.py",
+   "test_v94_phase14_regression.py",
+   "test_v94_phase15_regression.py",
+   "test_v94_phase16_regression.py",
+   "test_v94_phase17_regression.py",
+   "test_v94_phase18_regression.py",
+   "test_v94_phase19_regression.py",
+   "test_v94_phase1_regression.py",
+   "test_v94_phase20_regression.py",
+   "test_v94_phase21_regression.py",
+   "test_v94_phase22_regression.py",
+   "test_v94_phase23_regression.py",
+   "test_v94_phase24_regression.py",
+   "test_v94_phase2_regression.py",
+   "test_v94_phase3_regression.py",
+   "test_v94_phase4_regression.py",
+   "test_v94_phase5_regression.py",
+   "test_v94_phase6_regression.py",
+   "test_v94_phase7_regression.py",
+   "test_v94_phase8_regression.py",
+   "test_v94_phase9_regression.py",
+   "test_v951_fault_injection.py",
+   "test_v96_audit2_repro.py",
+   "test_v96_fault_injection.py",
+   "test_v97_directive3_independent.py",
+   "test_v97_directive4_risk_audit.py",
+   "test_v97_directive5_security_audit.py",
+   "test_v981_audit2_remediation.py",
+   "test_v98_regression.py",
+   "test_v9_engine_gates.py",
+   "test_v9_integration.py",
+   "test_wizard.py",
+   "update_manifest_v98.py",
+   "verify_live_phase12.py",
+   "verify_new_key.py",
+   "walk_forward.py",
+   "wizard.py"
+  ],
+  "services": [
+   "services/__init__.py",
+   "services/exchange_adaptor.py",
+   "services/execution_service.py",
+   "services/risk_engine.py"
+  ],
+  "persistence": [
+   "persistence/__init__.py",
+   "persistence/store.py"
+  ],
+  "research_artifacts": [
+   "holdout_ledger.json",
+   "research_manifest_17_20.json",
+   "research_v981_holdout.json",
+   "research_v981_montecarlo.json",
+   "research_v98_final_cfg.json",
+   "research_v98_holdout.json",
+   "research_v98_montecarlo.json",
+   "research_v98_stage1.json",
+   "research_v98_stage2.json",
+   "research_v98_stage3.json"
+  ],
+  "tests": [
+   "test_advisor_card.py",
+   "test_bale_bot.py",
+   "test_common_v94.py",
+   "test_daily_reporter.py",
+   "test_daily_reporter_offline.py",
+   "test_data_hub.py",
+   "test_data_hub_offline.py",
+   "test_gui_v7.py",
+   "test_private_key_claim.py",
+   "test_runner_events.py",
+   "test_services.py",
+   "test_v7_integration.py",
+   "test_v92_regression.py",
+   "test_v93_regression.py",
+   "test_v94_phase10_regression.py",
+   "test_v94_phase11_regression.py",
+   "test_v94_phase12_regression.py",
+   "test_v94_phase13_regression.py",
+   "test_v94_phase14_regression.py",
+   "test_v94_phase15_regression.py",
+   "test_v94_phase16_regression.py",
+   "test_v94_phase17_regression.py",
+   "test_v94_phase18_regression.py",
+   "test_v94_phase19_regression.py",
+   "test_v94_phase1_regression.py",
+   "test_v94_phase20_regression.py",
+   "test_v94_phase21_regression.py",
+   "test_v94_phase22_regression.py",
+   "test_v94_phase23_regression.py",
+   "test_v94_phase24_regression.py",
+   "test_v94_phase2_regression.py",
+   "test_v94_phase3_regression.py",
+   "test_v94_phase4_regression.py",
+   "test_v94_phase5_regression.py",
+   "test_v94_phase6_regression.py",
+   "test_v94_phase7_regression.py",
+   "test_v94_phase8_regression.py",
+   "test_v94_phase9_regression.py",
+   "test_v951_fault_injection.py",
+   "test_v96_audit2_repro.py",
+   "test_v96_fault_injection.py",
+   "test_v97_directive3_independent.py",
+   "test_v97_directive4_risk_audit.py",
+   "test_v97_directive5_security_audit.py",
+   "test_v981_audit2_remediation.py",
+   "test_v98_regression.py",
+   "test_v9_engine_gates.py",
+   "test_v9_integration.py",
+   "test_wizard.py"
+  ],
+  "docs": [
+   "AUDIT_RESPONSE_PHASE14.md",
+   "AUDIT_RESPONSE_PHASE15.md",
+   "AUDIT_RESPONSE_PHASE22.md",
+   "AUDIT_RESPONSE_v981.md",
+   "CHANGELOG.md",
+   "CHANGELOG_PHASE20_v2.md",
+   "CHANGELOG_v9_1.md",
+   "CHANGELOG_v9_2.md",
+   "CHANGELOG_v9_3.md",
+   "CHANGELOG_v9_5_1.md",
+   "CHANGELOG_v9_6.md",
+   "CHANGELOG_v9_8.md",
+   "CHANGELOG_v9_8_1.md",
+   "HANDOFF_FOR_REVIEW.md",
+   "HANDOFF_v951_for_archive.md",
+   "KNOWN_ISSUES.md",
+   "PHASE10_CHANGELOG.md",
+   "PHASE10_TEST_REPORT.md",
+   "PHASE11_CHANGELOG.md",
+   "PHASE11_TEST_REPORT.md",
+   "PHASE12_CHANGELOG.md",
+   "PHASE12_TEST_REPORT.md",
+   "PHASE13_CHANGELOG.md",
+   "PHASE13_TEST_REPORT.md",
+   "PHASE14_CHANGELOG.md",
+   "PHASE15_CHANGELOG.md",
+   "PHASE16_CHANGELOG.md",
+   "PHASE17_CHANGELOG.md",
+   "PHASE18_CHANGELOG.md",
+   "PHASE19_CHANGELOG.md",
+   "PHASE1_CHANGELOG.md",
+   "PHASE1_TEST_REPORT.md",
+   "PHASE20_CHANGELOG.md",
+   "PHASE21_CHANGELOG.md",
+   "PHASE22_CHANGELOG.md",
+   "PHASE23_CHANGELOG.md",
+   "PHASE24_CHANGELOG.md",
+   "PHASE2_CHANGELOG.md",
+   "PHASE2_TEST_REPORT.md",
+   "PHASE9_CHANGELOG.md",
+   "PHASE9_TEST_REPORT.md",
+   "PHASES_3-8_CHANGELOG.md",
+   "PHASES_3-8_TEST_REPORT.md",
+   "README.md",
+   "RESEARCH_v98.md"
+  ]
+ },
+ "remediation_plan": {
+  "phase": "APEX_v9.9 — Master Engineering Remediation",
+  "baseline": {
+   "version": "9.8.1",
+   "generated": "2026-12-05",
+   "source_file_count": 107,
+   "test_count": 49,
+   "regression_baseline": {
+    "total_ok": 1123,
+    "total_fail": 0,
+    "suites": 44,
+    "broken": 0,
+    "note": "گزارش تمیز — هیچ FAIL/BROKEN؛ راستی‌آزمایی ZIP: دو suite کلیدی از بستهٔ استخراج‌شده در دایرکتوری تمیز سبز شد"
+   },
+   "holdout_ledger_entries": 2,
+   "holdout_dataset_sha": "31d60dc7fe58e012ae29bc25be78ec8da77632d150f92ec94a3af77d5656e7a8",
+   "holdout_config_sha": "123c1ccc404c957079c3468620a1a79c5510a01042adaea7ef44d108f13ceabd",
+   "strategy_config_frozen": true,
+   "strategy_params_change": "FORBIDDEN — فقط اصلاحات مهندسی"
+  },
+  "phases": [
+   {
+    "id": 1,
+    "title": "مسیر دادهٔ مرکزی + قابلیت حمل ZIP",
+    "fixes": [
+     "حل‌کنندهٔ مرکزی resolve_data_dir",
+     "حذف همهٔ مسیرهای مطلق",
+     "خطای صریح به‌جای None بی‌صدا"
+    ]
+   },
+   {
+    "id": 2,
+    "title": "Warm-up علّی EMA200 روزانه در WFA",
+    "fixes": [
+     "سری EMA روزانهٔ علّی یک‌بار روی کل تاریخ",
+     "نگاشت مقدار تکمیل‌شده به هر 4H",
+     "تست هم‌ارزی عددی WFA=Holdout=Live"
+    ]
+   },
+   {
+    "id": 3,
+    "title": "موتور پرتفوی علّی + حسابداری واحد",
+    "fixes": [
+     "قیمت اجرا (Open کندل اجرا) ≠ قیمت MTM (Close کندل تکمیل‌شده)",
+     "دفتر معاملات پرتفوی مستقل با همهٔ فیلدها",
+     "همهٔ معیارها از همان دفتر + همان منحنی",
+     "نامتغیر حسابداری: Equity0+PnL−Cost=Equity",
+     "رد صریح با دلیل؛ حذف بی‌صدا ممنوع"
+    ]
+   },
+   {
+    "id": 4,
+    "title": "یکپارچگی اجرای بک‌تست",
+    "fixes": [
+     "پایان داده: باز نگه‌داشتن MTM یا بستن با قانون مستند",
+     "m+1 مفقود → قیمت ساختگی ممنوع"
+    ]
+   },
+   {
+    "id": 5,
+    "title": "SHORT اسپات یکسان live↔بک‌تست",
+    "fixes": [
+     "تمایز OPEN_LONG/CLOSE_LONG/SELL_HOLDINGS/OPEN_SHORT/CLOSE_SHORT",
+     "سیگنال SHORT با LONG باز → بستن، نه رد",
+     "حذف assertion صوری (or len>=0)"
+    ]
+   },
+   {
+    "id": 6,
+    "title": "Paper Exchange حالت‌دار",
+    "fixes": [
+     "_confirm_exit: New→EXIT_PENDING بماند، Partial→کاهش جزئی، Filled کامل",
+     "Intent رد/پرنشده → نهایی (نه PENDING_SEND)",
+     "لغو باقی‌ماندهٔ Paper داخلی (نه API صرافی)",
+     "تست انکار شبکه: هیچ endpoint جهش صرافی در Paper"
+    ]
+   },
+   {
+    "id": 7,
+    "title": "Startup فوری + ایزوله‌سازی خطا",
+    "fixes": [
+     "چرخهٔ اولیه قبل از wait (GUI=CLI)",
+     "مرز Exception هر پوزیشن/سفارش",
+     "بدون pass بی‌صدا؛ آلارم + حفظ رکورد"
+    ]
+   },
+   {
+    "id": 8,
+    "title": "Config Hash کامل + اعتبارسنجی",
+    "fixes": [
+     "همهٔ تنظیمات مؤثر رفتاری در config_hash",
+     "validate سخت قبل از Start (محدوده/نوع/یکتایی)"
+    ]
+   },
+   {
+    "id": 9,
+    "title": "کیفیت داده + گپ 4H + provenance",
+    "fixes": [
+     "گزارش کیفیت per-asset/tf (گپ/تکراری/نامرتب/null)",
+     "سیاست گپ مستند: توقف سیگنال تا دادهٔ تازه",
+     "همهٔ آزمایش‌ها با هش کامل reproducible"
+    ]
+   },
+   {
+    "id": 10,
+    "title": "حاکمیت Holdout",
+    "fixes": [
+     "لجر هش‌زنجیرهٔ append-only با قفل فایل",
+     "رزرو قبل از اجرا؛ تکرار → رد",
+     "بازهٔ 2025-01→2026-11: SEALED برای همیشه"
+    ]
+   },
+   {
+    "id": 11,
+    "title": "مونت‌کارلو پرتفوی + DSR",
+    "fixes": [
+     "Block bootstrap روی بازده‌های هم‌زمان پرتفوی",
+     "تعداد trials از رجیستری آزمایش (نه هاردکد)",
+     "DSR هم‌فرکانس با منحنی؛ UNVERIFIED اگر فرض‌ها ناشناخته"
+    ]
+   },
+   {
+    "id": 12,
+    "title": "کیفیت تست + مانيفست کامل",
+    "fixes": [
+     "حذف assertionهای صوری",
+     "وضعیت‌های PASS/FAIL/BROKEN/SKIP/UNVERIFIED جدا",
+     "SHA256 همهٔ فایل‌های ZIP + کل آرشیو",
+     "رانر: بدون فعال‌سازی سراسری گیت live؛ بررسی returncode"
+    ]
+   }
+  ],
+  "acceptance": "27 شرط FINAL ACCEPTANCE"
+ }
+}
