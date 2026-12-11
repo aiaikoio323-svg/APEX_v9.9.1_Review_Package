@@ -1,0 +1,28 @@
+{
+ "version": "APEX v9.9.2",
+ "source_commit": "6e318e8a750214db81138d65a2f3b56f2072b70b",
+ "tag": "v9.9.2",
+ "zip_name": "APEX_v9_9_2.zip",
+ "zip_sha256": "a037acf24ee4bd7f0f99de59f8d670a0c2d90c4d624cb4b2347d27d45ca3c6b0",
+ "zip_bytes": 21948637,
+ "zip_built_by": "git archive --format=zip --prefix=APEX_v9_9_2/ v9.9.2",
+ "manifest_sha256": "601cd37f2c599eec6840e2d5946a0688560053874d0e00cccef9caf908850bcc",
+ "manifest_files": 290,
+ "python": "3.12.16",
+ "regression_from_zip": {
+  "ok": 1363,
+  "fail": 0,
+  "suites": 62
+ },
+ "dependencies": [
+  "numpy>=1.24",
+  "cryptography>=41"
+ ],
+ "security": {
+  "token_status": "MANUAL_ACTION_REQUIRED — revocation by owner (found in local repo history, not in this publish history)",
+  "auto_live": "OFF",
+  "margin_live": "OFF",
+  "ci_status": "UNVERIFIED — first run must be observed by owner on GitHub Actions"
+ },
+ "reproduce": "git checkout v9.9.2 && git archive --format=zip --prefix=APEX_v9_9_2/ -o APEX_v9_9_2.zip v9.9.2"
+}

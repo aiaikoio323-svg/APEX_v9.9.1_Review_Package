@@ -1,0 +1,504 @@
+{
+ "generated": "2026-12-11T19:10:22",
+ "runner": "run_regression.py",
+ "total_ok": 1363,
+ "total_fail": 0,
+ "suites": [
+  {
+   "suite": "test_v94_phase10_regression.py",
+   "status": "PASS",
+   "ok": 36,
+   "fail": 0,
+   "sec": 0.2,
+   "detail": ""
+  },
+  {
+   "suite": "test_v94_phase11_regression.py",
+   "status": "PASS",
+   "ok": 20,
+   "fail": 0,
+   "sec": 0.1,
+   "detail": ""
+  },
+  {
+   "suite": "test_v94_phase12_regression.py",
+   "status": "PASS",
+   "ok": 21,
+   "fail": 0,
+   "sec": 0.0,
+   "detail": ""
+  },
+  {
+   "suite": "test_v94_phase13_regression.py",
+   "status": "PASS",
+   "ok": 27,
+   "fail": 0,
+   "sec": 0.2,
+   "detail": ""
+  },
+  {
+   "suite": "test_v94_phase14_regression.py",
+   "status": "PASS",
+   "ok": 21,
+   "fail": 0,
+   "sec": 0.1,
+   "detail": ""
+  },
+  {
+   "suite": "test_v94_phase15_regression.py",
+   "status": "UNVERIFIED",
+   "ok": null,
+   "fail": null,
+   "sec": 0.0,
+   "detail": "⏭ skip: .github/workflows فقط در مخزن CI موجود است — نتیجهٔ Phase15: 0 چک در بستهٔ آفلاین"
+  },
+  {
+   "suite": "test_v94_phase16_regression.py",
+   "status": "PASS",
+   "ok": 32,
+   "fail": 0,
+   "sec": 1.1,
+   "detail": ""
+  },
+  {
+   "suite": "test_v94_phase17_regression.py",
+   "status": "PASS",
+   "ok": 14,
+   "fail": 0,
+   "sec": 0.3,
+   "detail": ""
+  },
+  {
+   "suite": "test_v94_phase18_regression.py",
+   "status": "PASS",
+   "ok": 24,
+   "fail": 0,
+   "sec": 0.5,
+   "detail": ""
+  },
+  {
+   "suite": "test_v94_phase19_regression.py",
+   "status": "PASS",
+   "ok": 16,
+   "fail": 0,
+   "sec": 1.0,
+   "detail": ""
+  },
+  {
+   "suite": "test_v94_phase1_regression.py",
+   "status": "PASS",
+   "ok": 50,
+   "fail": 0,
+   "sec": 0.2,
+   "detail": ""
+  },
+  {
+   "suite": "test_v94_phase20_regression.py",
+   "status": "PASS",
+   "ok": 32,
+   "fail": 0,
+   "sec": 0.9,
+   "detail": ""
+  },
+  {
+   "suite": "test_v94_phase21_regression.py",
+   "status": "PASS",
+   "ok": 48,
+   "fail": 0,
+   "sec": 4.3,
+   "detail": ""
+  },
+  {
+   "suite": "test_v94_phase22_regression.py",
+   "status": "PASS",
+   "ok": 28,
+   "fail": 0,
+   "sec": 0.1,
+   "detail": ""
+  },
+  {
+   "suite": "test_v94_phase23_regression.py",
+   "status": "PASS",
+   "ok": 19,
+   "fail": 0,
+   "sec": 0.1,
+   "detail": ""
+  },
+  {
+   "suite": "test_v94_phase24_regression.py",
+   "status": "PASS",
+   "ok": 17,
+   "fail": 0,
+   "sec": 0.1,
+   "detail": ""
+  },
+  {
+   "suite": "test_v94_phase2_regression.py",
+   "status": "PASS",
+   "ok": 20,
+   "fail": 0,
+   "sec": 0.1,
+   "detail": ""
+  },
+  {
+   "suite": "test_v94_phase3_regression.py",
+   "status": "PASS",
+   "ok": 19,
+   "fail": 0,
+   "sec": 0.1,
+   "detail": ""
+  },
+  {
+   "suite": "test_v94_phase4_regression.py",
+   "status": "PASS",
+   "ok": 26,
+   "fail": 0,
+   "sec": 0.1,
+   "detail": ""
+  },
+  {
+   "suite": "test_v94_phase5_regression.py",
+   "status": "PASS",
+   "ok": 19,
+   "fail": 0,
+   "sec": 0.1,
+   "detail": ""
+  },
+  {
+   "suite": "test_v94_phase6_regression.py",
+   "status": "PASS",
+   "ok": 14,
+   "fail": 0,
+   "sec": 0.1,
+   "detail": ""
+  },
+  {
+   "suite": "test_v94_phase7_regression.py",
+   "status": "PASS",
+   "ok": 13,
+   "fail": 0,
+   "sec": 0.1,
+   "detail": ""
+  },
+  {
+   "suite": "test_v94_phase8_regression.py",
+   "status": "PASS",
+   "ok": 15,
+   "fail": 0,
+   "sec": 0.6,
+   "detail": ""
+  },
+  {
+   "suite": "test_v94_phase9_regression.py",
+   "status": "PASS",
+   "ok": 24,
+   "fail": 0,
+   "sec": 0.1,
+   "detail": ""
+  },
+  {
+   "suite": "test_advisor_card.py",
+   "status": "PASS",
+   "ok": 16,
+   "fail": 0,
+   "sec": 0.6,
+   "detail": ""
+  },
+  {
+   "suite": "test_data_hub_offline.py",
+   "status": "PASS",
+   "ok": 16,
+   "fail": 0,
+   "sec": 0.1,
+   "detail": ""
+  },
+  {
+   "suite": "test_daily_reporter_offline.py",
+   "status": "PASS",
+   "ok": 8,
+   "fail": 0,
+   "sec": 0.1,
+   "detail": ""
+  },
+  {
+   "suite": "test_wizard.py",
+   "status": "PASS",
+   "ok": 25,
+   "fail": 0,
+   "sec": 0.0,
+   "detail": ""
+  },
+  {
+   "suite": "test_bale_bot.py",
+   "status": "PASS",
+   "ok": 52,
+   "fail": 0,
+   "sec": 7.2,
+   "detail": ""
+  },
+  {
+   "suite": "test_daily_reporter.py",
+   "status": "PASS",
+   "ok": 32,
+   "fail": 0,
+   "sec": 11.5,
+   "detail": ""
+  },
+  {
+   "suite": "test_runner_events.py",
+   "status": "PASS",
+   "ok": 13,
+   "fail": 0,
+   "sec": 0.1,
+   "detail": ""
+  },
+  {
+   "suite": "test_services.py",
+   "status": "PASS",
+   "ok": 32,
+   "fail": 0,
+   "sec": 0.1,
+   "detail": ""
+  },
+  {
+   "suite": "test_v92_regression.py",
+   "status": "PASS",
+   "ok": 37,
+   "fail": 0,
+   "sec": 0.1,
+   "detail": ""
+  },
+  {
+   "suite": "test_v93_regression.py",
+   "status": "PASS",
+   "ok": 29,
+   "fail": 0,
+   "sec": 0.1,
+   "detail": ""
+  },
+  {
+   "suite": "test_v951_fault_injection.py",
+   "status": "PASS",
+   "ok": 29,
+   "fail": 0,
+   "sec": 0.1,
+   "detail": ""
+  },
+  {
+   "suite": "test_v96_audit2_repro.py",
+   "status": "PASS",
+   "ok": 31,
+   "fail": 0,
+   "sec": 13.1,
+   "detail": ""
+  },
+  {
+   "suite": "test_v96_fault_injection.py",
+   "status": "PASS",
+   "ok": 46,
+   "fail": 0,
+   "sec": 0.2,
+   "detail": ""
+  },
+  {
+   "suite": "test_v97_directive3_independent.py",
+   "status": "PASS",
+   "ok": 38,
+   "fail": 0,
+   "sec": 39.1,
+   "detail": ""
+  },
+  {
+   "suite": "test_v97_directive4_risk_audit.py",
+   "status": "PASS",
+   "ok": 13,
+   "fail": 0,
+   "sec": 0.1,
+   "detail": ""
+  },
+  {
+   "suite": "test_v97_directive5_security_audit.py",
+   "status": "PASS",
+   "ok": 10,
+   "fail": 0,
+   "sec": 0.0,
+   "detail": ""
+  },
+  {
+   "suite": "test_v981_audit2_remediation.py",
+   "status": "PASS",
+   "ok": 43,
+   "fail": 0,
+   "sec": 0.6,
+   "detail": ""
+  },
+  {
+   "suite": "test_v98_regression.py",
+   "status": "PASS",
+   "ok": 20,
+   "fail": 0,
+   "sec": 0.9,
+   "detail": ""
+  },
+  {
+   "suite": "test_v991_phase13_signals.py",
+   "status": "PASS",
+   "ok": 29,
+   "fail": 0,
+   "sec": 0.1,
+   "detail": ""
+  },
+  {
+   "suite": "test_v991_phase1_paper_exit.py",
+   "status": "PASS",
+   "ok": 17,
+   "fail": 0,
+   "sec": 0.1,
+   "detail": ""
+  },
+  {
+   "suite": "test_v991_phase4_eod.py",
+   "status": "PASS",
+   "ok": 4,
+   "fail": 0,
+   "sec": 0.1,
+   "detail": ""
+  },
+  {
+   "suite": "test_v991_phase6_holdout.py",
+   "status": "PASS",
+   "ok": 19,
+   "fail": 0,
+   "sec": 0.1,
+   "detail": ""
+  },
+  {
+   "suite": "test_v991_phase7_stats.py",
+   "status": "PASS",
+   "ok": 13,
+   "fail": 0,
+   "sec": 0.0,
+   "detail": ""
+  },
+  {
+   "suite": "test_v991_phase9_config.py",
+   "status": "PASS",
+   "ok": 13,
+   "fail": 0,
+   "sec": 0.8,
+   "detail": ""
+  },
+  {
+   "suite": "test_v99_phase10_holdout.py",
+   "status": "PASS",
+   "ok": 17,
+   "fail": 0,
+   "sec": 0.0,
+   "detail": ""
+  },
+  {
+   "suite": "test_v99_phase11_montecarlo.py",
+   "status": "PASS",
+   "ok": 10,
+   "fail": 0,
+   "sec": 1.1,
+   "detail": ""
+  },
+  {
+   "suite": "test_v99_phase12_quality.py",
+   "status": "PASS",
+   "ok": 12,
+   "fail": 0,
+   "sec": 0.1,
+   "detail": ""
+  },
+  {
+   "suite": "test_v99_phase1_portability.py",
+   "status": "PASS",
+   "ok": 8,
+   "fail": 0,
+   "sec": 0.4,
+   "detail": ""
+  },
+  {
+   "suite": "test_v99_phase2_daily_ema.py",
+   "status": "PASS",
+   "ok": 16,
+   "fail": 0,
+   "sec": 0.1,
+   "detail": ""
+  },
+  {
+   "suite": "test_v99_phase3_portfolio.py",
+   "status": "PASS",
+   "ok": 18,
+   "fail": 0,
+   "sec": 14.5,
+   "detail": ""
+  },
+  {
+   "suite": "test_v99_phase4_execution.py",
+   "status": "PASS",
+   "ok": 11,
+   "fail": 0,
+   "sec": 0.1,
+   "detail": ""
+  },
+  {
+   "suite": "test_v99_phase5_short_unify.py",
+   "status": "PASS",
+   "ok": 15,
+   "fail": 0,
+   "sec": 0.2,
+   "detail": ""
+  },
+  {
+   "suite": "test_v99_phase6_paper.py",
+   "status": "PASS",
+   "ok": 22,
+   "fail": 0,
+   "sec": 0.1,
+   "detail": ""
+  },
+  {
+   "suite": "test_v99_phase7_startup.py",
+   "status": "PASS",
+   "ok": 10,
+   "fail": 0,
+   "sec": 1.3,
+   "detail": ""
+  },
+  {
+   "suite": "test_v99_phase8_config.py",
+   "status": "PASS",
+   "ok": 11,
+   "fail": 0,
+   "sec": 0.1,
+   "detail": ""
+  },
+  {
+   "suite": "test_v99_phase9_data_quality.py",
+   "status": "PASS",
+   "ok": 23,
+   "fail": 0,
+   "sec": 0.7,
+   "detail": ""
+  },
+  {
+   "suite": "test_v9_engine_gates.py",
+   "status": "PASS",
+   "ok": 23,
+   "fail": 0,
+   "sec": 0.1,
+   "detail": ""
+  },
+  {
+   "suite": "test_v9_integration.py",
+   "status": "PASS",
+   "ok": 27,
+   "fail": 0,
+   "sec": 0.2,
+   "detail": ""
+  }
+ ]
+}
